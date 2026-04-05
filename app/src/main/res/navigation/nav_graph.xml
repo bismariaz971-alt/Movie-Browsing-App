@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/home">
+
+    <fragment
+        android:id="@+id/home"
+        android:name="com.example.moviebrowsingapp.HomeFragment"
+        android:label="home">
+        <action
+            android:id="@+id/action_home_to_detail"
+            app:destination="@+id/detailFragment"/>
+
+    </fragment>
+
+    <fragment
+        android:id="@+id/search"
+        android:name="com.example.moviebrowsingapp.SearchFragment"
+        android:label="Search">
+
+        <action
+            android:id="@+id/action_search_to_detail"
+            app:destination="@+id/detailFragment"/>
+
+    </fragment>
+
+    <fragment
+        android:id="@+id/watchList"
+        android:name="com.example.moviebrowsingapp.WatchlistFragment"
+        android:label="WatchList">
+
+        <action
+            android:id="@+id/action_watchlist_to_detail"
+            app:destination="@+id/detailFragment"/>
+
+    </fragment>
+    <fragment
+        android:id="@+id/detailFragment"
+        android:name="com.example.moviebrowsingapp.DetailFragment"
+        android:label="Detail"/>
+
+</navigation>
